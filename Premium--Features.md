@@ -60,3 +60,8 @@ We plan to add ways for users to link their socials, personal sites, employers, 
 
 We plan to catalog things like users' most active topics, total statements, total rebuttals, etc. This will get fully fleshed out with a UI design soon. 
 
+# Maybe Features 
+
+### GPT judging on flows for individual statements 
+
+### GPT recommendations for writing cards 
