@@ -8,7 +8,11 @@ You'll have the ability to make topics invite-only for both viewing and editing.
 
 ### Add users to topics 
 
+![image](https://user-images.githubusercontent.com/15804464/226640137-34c02ff6-db7b-409a-8f34-24ceb94490fc.png)
+
 ### Manage user roles
+
+![image](https://user-images.githubusercontent.com/15804464/226640223-7b54608e-7173-4242-ba4e-71d3afb2fb40.png)
 
 User roles will be: 
 
