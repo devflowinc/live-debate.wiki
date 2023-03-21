@@ -4,6 +4,8 @@
 
 ###  Private Topics 
 
+You'll have the ability to make topics invite-only for both viewing and editing. 
+
 ### Add users to topics 
 
 ### Manage user roles
@@ -13,6 +15,7 @@ User roles will be:
 - administrator
 - moderator
 - contributor 
+- viewer
 
 ### Timeout users
 
