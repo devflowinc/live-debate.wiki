@@ -21,9 +21,9 @@ User roles will be:
 - contributor 
 - viewer
 
-### Timeout users
+### Timeout and Ban Users
 
-### Ban users
+https://user-images.githubusercontent.com/15804464/226641286-29e8fa3d-de88-4572-9e4f-41ee48bf3086.mp4
 
 ## Card Management Features 
 
