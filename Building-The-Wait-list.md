@@ -29,8 +29,9 @@ Finally, a class of audiences that aren't included are folks who are trying to p
 I don't have all that many ideas for this, but I'll document them regardless. 
 
 1. Mass phone+email outreach through Apollo, TruePeopleSearch, SendGrid, MailReach, and all the like. Regardless of anything, we should do this. It can't really go wrong. 
-2. Socials - Particularly for the technically-minded audience I think this is viable. Especially given that we stream semi-frequently. 
-3. SEO - Pretty challenging given the requirements around writing high value content. But it's otherwise viable. 
+2. Live-events. I'd like to go and setup a table at debate camps, debate tournaments, and maybe the UT campus. Not our highest priority audience but High School and College are where we have the best shot of achieving some kind of virality. 
+3. Socials - Particularly for the technically-minded audience I think this is viable. Especially given that we stream semi-frequently. 
+4. SEO - Pretty challenging given the requirements around writing high value content. But it's otherwise viable. 
 
 ### What Do We Want From the Audience? 
 
